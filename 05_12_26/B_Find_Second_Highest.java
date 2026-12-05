@@ -2,8 +2,8 @@
 
 public class B_Find_Second_Highest {
     public static void main(String[] args) {
-        // int[] arr = {10, 40, 23, 56, 22};
-        int[] arr = {10, 10, 10};
+        int[] arr = {10, 40, 23, 56, 22};
+        // int[] arr = {10, 10, 10};
 
         int Highest = Integer.MIN_VALUE;
         int secHighest = Integer.MIN_VALUE;
