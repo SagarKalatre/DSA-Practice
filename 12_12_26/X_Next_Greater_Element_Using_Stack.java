@@ -3,7 +3,7 @@
 import java.util.Arrays;
 import java.util.Stack;
 
-public class D_Next_Greater_Element_Using_Stack {
+public class X_Next_Greater_Element_Using_Stack {
     public static void main(String[] args) {
         int[] arr = {4, 5, 2, 10, 8};
         int[] result = new int[arr.length];
