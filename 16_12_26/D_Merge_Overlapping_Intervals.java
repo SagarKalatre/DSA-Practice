@@ -16,12 +16,10 @@ public class D_Merge_Overlapping_Intervals {
             {15, 18}
         };
 
-        // Step 1: Sort by starting value
         Arrays.sort(intervals, (a, b) ->
             Integer.compare(a[0], b[0])
         );
 
-        // Step 2: Store merged intervals
         ArrayList<int[]> result = new ArrayList<>();
 
         for (int i = 0; i < intervals.length; i++) {
@@ -29,7 +27,6 @@ public class D_Merge_Overlapping_Intervals {
             int start = intervals[i][0];
             int end = intervals[i][1];
 
-            // Step 3: Check overlap with last interval
             if (!result.isEmpty() &&
                 start <= result.get(result.size() - 1)[1]) {
 
@@ -41,7 +38,6 @@ public class D_Merge_Overlapping_Intervals {
             }
         }
 
-        // Step 4: Print result
         System.out.println("Merged Intervals:");
 
         for (int[] interval : result) {

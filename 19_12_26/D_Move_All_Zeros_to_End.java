@@ -1,7 +1,6 @@
 // package 19_12_26;
 
 import java.util.Arrays;
-import java.util.HashMap;
 
 public class D_Move_All_Zeros_to_End {
     public static void main(String[] args) {

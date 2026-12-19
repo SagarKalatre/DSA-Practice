@@ -1,5 +1,3 @@
-import java.util.HashMap;
-
 public class C_Find_Majority_Element_Using_Boyer_Moore {
     public static void main(String[] args) {
         int[] arr = {2, 2, 1, 1, 2, 2, 2};

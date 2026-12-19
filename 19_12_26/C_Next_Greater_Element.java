@@ -1,6 +1,5 @@
 // package 19_12_26;
 
-import java.util.Arrays;
 import java.util.Stack;
 
 public class C_Next_Greater_Element {
