@@ -21,6 +21,6 @@ public class C_Container_With_Most_Water {
                 right--;
             }
         }
-        System.out.println(maxWater);
+        System.out.println("Maximum Water : " + maxWater);
     }
 }
